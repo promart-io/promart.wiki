@@ -7,7 +7,7 @@ The **ProMART** platform is running inside a **Kubernetes** cluster, which is de
 
 ![](https://lh4.googleusercontent.com/NDoVDYmvGcFhAGS1glqS2Wy0GF9xRsPNLigweCs52sKK2RJH6Mdz1XX2fiDSAtpbDsCbx2ouVAcwYg=w1920-h969)
 
-> **Note:** So far there is only a **dev** cluster, but the expectations to the landscape strategy is to have also **staging** and **prod** clusters. _Alternative to the Gardener service could be also [AWS EKS](https://aws.amazon.com/eks/)._
+> **Note:** So far there is only a **dev** cluster, but the expectations are to have also **staging** and **prod** clusters. _Alternative to the Gardener service could be also [AWS EKS](https://aws.amazon.com/eks/)._
 
 
 
