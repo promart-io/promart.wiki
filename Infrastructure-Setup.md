@@ -6,7 +6,7 @@
   - [Trial Landscape](#Trial-Landscape)
   - [Low-Code Instance](#Low-Code-Instance)
 # Resources:
-> Download the following resources, before continue reading
+> **Download the following resources, before continue reading**
   - [rbac-config.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/rbac-config.yaml)
   - [auth.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/auth.yaml)
   - [keycloak.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/keycloak.yaml)
