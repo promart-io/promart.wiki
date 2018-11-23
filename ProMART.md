@@ -2,6 +2,7 @@
 The **ProMART** platform is running inside a **Kubernetes** cluster, which is deployed through **Gardener**.
 
 - [Gardener Dashboard](https://dashboard.garden.canary.k8s.ondemand.com)
+- [Infrastructure - Setup](Infrastructure-Setup)
 
 ![](https://lh4.googleusercontent.com/NDoVDYmvGcFhAGS1glqS2Wy0GF9xRsPNLigweCs52sKK2RJH6Mdz1XX2fiDSAtpbDsCbx2ouVAcwYg=w1920-h969)
 
