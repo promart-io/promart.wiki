@@ -1,4 +1,9 @@
 # Authentication
+### Resources:
+> Download the following resources, before continue reading
+  - [auth.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/auth.yaml)
+  - [keycloak.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/keycloak.yaml)
+### Steps:
 1. _Install [Helm](https://helm.sh/)_: `brew install kubernetes-helm`
 1. _RBAC Configuration_: `kubectl create -f rbac-config.yaml`
      - **_rbac-config.yaml_**
