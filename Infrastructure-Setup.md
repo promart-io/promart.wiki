@@ -4,6 +4,7 @@
   - [rbac-config.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/rbac-config.yaml)
   - [auth.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/auth.yaml)
   - [keycloak.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/keycloak.yaml)
+  - [store.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store.yaml)
 ### Steps:
 1. _Install [Helm](https://helm.sh/)_: `brew install kubernetes-helm`
 1. _RBAC Configuration_: `kubectl create -f rbac-config.yaml`
@@ -42,6 +43,9 @@
     > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
 
 # Store Backend
-> TODO
+1. _Install Store_: Download the [store.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store.yaml)
+        `kubectl create -f store.yaml`
+    > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
+
 # Shared Low-Code Instance
 > TODO
