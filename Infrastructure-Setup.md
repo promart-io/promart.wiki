@@ -42,5 +42,6 @@
     > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
 
 # Store Backend
+> TODO
 # Shared Low-Code Instance
 > TODO
