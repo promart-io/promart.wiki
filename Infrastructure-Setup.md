@@ -31,7 +31,7 @@
         `kubectl create -f auth.yaml`
     > **Note:** _Before creating the K8s resources, you should replace **<your-email-address<your-email-address>>** with an email address, that will be used for registration in [Let’s Encrypt](https://letsencrypt.org/)_
 
-1. _Install [Keycloak](https://www.keycloak.org/)_: Following the steps of [this](http://www.dirigible.io/blogs/2018/06/25/kubernetes_keycloak_postgresql_dirigible.html) blog, you can find and download the [keycloak.yaml](http://www.dirigible.io/img/resources/yaml/keycloak.yaml)
+1. _Install [Keycloak](https://www.keycloak.org/)_: Following the steps of [this](http://www.dirigible.io/blogs/2018/06/25/kubernetes_keycloak_postgresql_dirigible.html) blog, you can find and download the [keycloak.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/keycloak.yaml)
         `kubectl create -f keycloak.yaml`
     > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
 
