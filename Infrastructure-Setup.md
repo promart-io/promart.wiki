@@ -61,7 +61,7 @@
 
 # Store Admin
 > **TODO:** Replicate the Data into the _**Store Public Backend**_
-1. _Install Store_: Download the [store-admin.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store-admin.yaml)
+1. _Install Store Admin_: Download the [store-admin.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store-admin.yaml)
         `kubectl create -f store-admin.yaml`
 
     > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
@@ -69,7 +69,7 @@
     > **TODO**
 
 # Trial Landscape
-1. _Install Store_: Download the [landscape-trial.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/landscape-trial.yaml)
+1. _Install Trial Landscape_: Download the [landscape-trial.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/landscape-trial.yaml)
         `kubectl create -f landscape-trial.yaml`
 
     > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
