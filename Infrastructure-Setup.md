@@ -12,6 +12,7 @@
   - [keycloak.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/keycloak.yaml)
   - [store.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store.yaml)
   - [store-admin.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store-admin.yaml)
+  - [landscape-trial.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/landscape-trial.yaml)
 
 # Authentication
 1. _Install [Helm](https://helm.sh/)_: `brew install kubernetes-helm`
@@ -68,8 +69,10 @@
     > **TODO**
 
 # Trial Landscape
-1. _Install Dirigible_:
-    > **TODO**
+1. _Install Store_: Download the [landscape-trial.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/landscape-trial.yaml)
+        `kubectl create -f landscape-trial.yaml`
+
+    > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
 1. _Configure Authentication_:
     > **TODO**
 
