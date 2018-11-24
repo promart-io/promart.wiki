@@ -11,6 +11,7 @@
   - [auth.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/auth.yaml)
   - [keycloak.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/keycloak.yaml)
   - [store.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store.yaml)
+  - [store-admin.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store-admin.yaml)
 
 # Authentication
 1. _Install [Helm](https://helm.sh/)_: `brew install kubernetes-helm`
