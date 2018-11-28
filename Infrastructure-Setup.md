@@ -2,8 +2,8 @@
   - [Resources](#Resources)
   - [Authentication](#Authentication)
   - [e-Commerce Admin](#e-Commerce-Admin)
-  - [Store Public Backend](#Store-Public-Backend)
   - [Store Admin](#Store-Admin)
+  - [Store Public Backend](#Store-Public-Backend)
   - [Trial Landscape](#Trial-Landscape)
   - [Low-Code Instance](#Low-Code-Instance)
 # Resources:
@@ -12,8 +12,8 @@
   - [auth.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/auth.yaml)
   - [keycloak.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/keycloak.yaml)
   - [e-commerce-admin.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/e-commerce-admin.yaml)
-  - [store.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store.yaml)
   - [store-admin.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store-admin.yaml)
+  - [store.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store.yaml)
   - [landscape-trial.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/landscape-trial.yaml)
 
 # Authentication
@@ -59,15 +59,10 @@
 
     > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
 1. _Configure Authentication_:
-    > **TODO**
-
-# Store Public Backend
-1. _Install Store_: Download the [store.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store.yaml)
-        `kubectl create -f store.yaml`
-
-    > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
-1. _Configure Authentication_:
-    > **TODO**
+    - **Realm:** ``e-commerce-admin``
+    - **Client ID:** ``admin``
+    - **Root URL:** ``e-commerce.<your-domain-name>``
+    - **User Roles:** ``Everyone, Developer, Operator``
 
 # Store Admin
 > **TODO:** Replicate the Data into the _**Store Public Backend**_
@@ -76,7 +71,18 @@
 
     > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
 1. _Configure Authentication_:
-    > **TODO**
+    - **Realm:** ``store-admin``
+    - **Client ID:** ``admin``
+    - **Root URL:** ``a-store.<your-domain-name>``
+    - **User Roles:** ``Everyone, Developer, Operator``
+
+# Store Public Backend
+1. _Install Store_: Download the [store.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store.yaml)
+        `kubectl create -f store.yaml`
+
+    > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
+1. _Configure Authentication_:
+    > **None Required**
 
 # Trial Landscape
 1. _Install Trial Landscape_: Download the [landscape-trial.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/landscape-trial.yaml)
@@ -84,7 +90,11 @@
 
     > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
 1. _Configure Authentication_:
-    > **TODO**
+    - **Realm:** ``landscape-trial``
+    - **Client ID:** ``trial``
+    - **Root URL:** ``trial.<your-domain-name>``
+    - **User Roles:** ``Everyone, Developer, Operator``
+    - **Identity Provider:** ``github/google/etc..``
 
 # Low-Code Instance
 1. _Install Dirigible_:
