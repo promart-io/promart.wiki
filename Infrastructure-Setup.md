@@ -1,6 +1,7 @@
 # Content:
   - [Resources](#Resources)
   - [Authentication](#Authentication)
+  - [e-Commerce Admin](#e-Commerce-Admin)
   - [Store Public Backend](#Store-Public-Backend)
   - [Store Admin](#Store-Admin)
   - [Trial Landscape](#Trial-Landscape)
@@ -10,6 +11,7 @@
   - [rbac-config.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/rbac-config.yaml)
   - [auth.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/auth.yaml)
   - [keycloak.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/keycloak.yaml)
+  - [e-commerce-admin.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/e-commerce-admin.yaml)
   - [store.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store.yaml)
   - [store-admin.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store-admin.yaml)
   - [landscape-trial.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/landscape-trial.yaml)
@@ -50,6 +52,14 @@
 1. _Install [Keycloak](https://www.keycloak.org/)_: Following the steps of [this](http://www.dirigible.io/blogs/2018/06/25/kubernetes_keycloak_postgresql_dirigible.html) blog, you can find and download the [keycloak.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/keycloak.yaml)
         `kubectl create -f keycloak.yaml`
     > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
+
+# e-Commerce Admin
+1. _Install e-Commerce Admin_: Download the [e-commerce-admin.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/e-commerce-admin.yaml)
+        `kubectl create -f e-commerce-admin.yaml`
+
+    > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
+1. _Configure Authentication_:
+    > **TODO**
 
 # Store Public Backend
 1. _Install Store_: Download the [store.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store.yaml)
