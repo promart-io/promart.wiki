@@ -61,7 +61,7 @@
 1. _Configure Authentication_:
     - **Realm:** ``e-commerce-admin``
     - **Client ID:** ``admin``
-    - **Root URL:** ``e-commerce.<your-domain-name>``
+    - **Root URL:** ``http://e-commerce.<your-domain-name>``
     - **User Roles:** ``Everyone, Developer, Operator``
 
 # Store Admin
@@ -73,7 +73,7 @@
 1. _Configure Authentication_:
     - **Realm:** ``store-admin``
     - **Client ID:** ``admin``
-    - **Root URL:** ``a-store.<your-domain-name>``
+    - **Root URL:** ``http://a-store.<your-domain-name>``
     - **User Roles:** ``Everyone, Developer, Operator``
 
 # Store Public Backend
@@ -92,7 +92,7 @@
 1. _Configure Authentication_:
     - **Realm:** ``landscape-trial``
     - **Client ID:** ``trial``
-    - **Root URL:** ``trial.<your-domain-name>``
+    - **Root URL:** ``http://trial.<your-domain-name>``
     - **User Roles:** ``Everyone, Developer, Operator``
     - **Identity Provider:** ``github/google/etc..``
 
