@@ -1,9 +1,8 @@
 # Content:
   - [Resources](#Resources)
   - [Authentication](#Authentication)
-  - [e-Commerce Admin](#e-Commerce-Admin)
   - [Store Admin](#Store-Admin)
-  - [Store Public Backend](#Store-Public-Backend)
+  - [Store (Public Backend)](#Store-Public-Backend)
   - [Trial Landscape](#Trial-Landscape)
   - [Low-Code Instance](#Low-Code-Instance)
 # Resources:
@@ -53,17 +52,6 @@
         `kubectl create -f keycloak.yaml`
     > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
 
-# e-Commerce Admin
-1. _Install e-Commerce Admin_: Download the [e-commerce-admin.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/e-commerce-admin.yaml)
-        `kubectl create -f e-commerce-admin.yaml`
-
-    > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
-1. _Configure Authentication_:
-    - **Realm:** ``e-commerce-admin``
-    - **Client ID:** ``admin``
-    - **Root URL:** ``http://e-commerce.<your-domain-name>``
-    - **User Roles:** ``Everyone, Developer, Operator``
-
 # Store Admin
 > **TODO:** Replicate the Data into the _**Store Public Backend**_
 1. _Install Store Admin_: Download the [store-admin.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store-admin.yaml)
@@ -76,7 +64,7 @@
     - **Root URL:** ``http://a-store.<your-domain-name>``
     - **User Roles:** ``Everyone, Developer, Operator``
 
-# Store Public Backend
+# Store (Public Backend)
 1. _Install Store_: Download the [store.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store.yaml)
         `kubectl create -f store.yaml`
 
