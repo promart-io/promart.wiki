@@ -41,7 +41,8 @@
      - See also [Helm - RBAC](https://github.com/helm/helm/blob/master/docs/rbac.md#user-content-example-service-account-with-cluster-admin-role)
 1. _Init [Tiller](https://docs.helm.sh/install/)_: `helm init --service-account tiller`
 1. _Install [Cert-Manager](https://cert-manager.readthedocs.io)_: `helm install --name cert-manager --namespace kube-system stable/cert-manager`
-       > **Note:** _The whole setup is based on [Let’s Encrypt](https://letsencrypt.org/) (free, automated, and open Certificate Authority)_
+
+     > **Note:** _The whole setup is based on [Let’s Encrypt](https://letsencrypt.org/) (free, automated, and open Certificate Authority)_
 
 1. _Create **Auth Namespace**_: Based on the steps of [this](http://www.dirigible.io/blogs/2018/06/25/kubernetes_keycloak_postgresql_dirigible.html) blog, you can find and download the [auth.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/auth.yaml)
         `kubectl create -f auth.yaml`
