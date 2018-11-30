@@ -10,7 +10,6 @@
   - [rbac-config.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/rbac-config.yaml)
   - [auth.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/auth.yaml)
   - [keycloak.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/keycloak.yaml)
-  - [e-commerce-admin.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/e-commerce-admin.yaml)
   - [store-admin.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store-admin.yaml)
   - [store.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/store.yaml)
   - [landscape-trial.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/landscape-trial.yaml)
