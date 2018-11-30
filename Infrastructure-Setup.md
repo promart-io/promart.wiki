@@ -61,7 +61,7 @@
 1. _Configure Authentication_:
     - **Realm:** ``store-admin``
     - **Client ID:** ``admin``
-    - **Root URL:** ``http://a-store.<your-domain-name>``
+    - **Root URL:** ``http://store-admin.<your-domain-name>``
     - **User Roles:** ``Everyone, Developer, Operator``
 
 # Store (Public Backend)
