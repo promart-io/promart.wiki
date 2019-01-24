@@ -96,7 +96,7 @@
     - **Client ID:** ``trial``
     - **Root URL:** ``http://try.<your-domain-name>``
     - **User Roles:** ``Everyone, Developer, Operator``
-    - **Identity Provider:** ``github/google/etc..
+    - **Identity Provider:** ``github/google/etc..``
 
 # Zeus
 1. _Install Zeus_: Download the [zeus.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/zeus.yaml)
