@@ -4,6 +4,7 @@
   - [Store Admin](#Store-Admin)
   - [Store (Public Backend)](#Store-Public-Backend)
   - [Trial Landscape](#Trial-Landscape)
+  - [Try it Out](#Try-it-Out)
   - [Zeus](#Zeus)
   - [Low-Code Instance](#Low-Code-Instance)
 # Resources:
@@ -84,6 +85,18 @@
     - **Root URL:** ``http://trial.<your-domain-name>``
     - **User Roles:** ``Everyone, Developer, Operator``
     - **Identity Provider:** ``github/google/etc..``
+
+# Try it Out
+1. _Install Try it Out: Download the [try-it-out.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/try-it-out.yaml)
+        `kubectl create -f try-it-out.yaml`
+
+    > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
+1. _Configure Authentication_:
+    - **Realm:** ``try-it-out``
+    - **Client ID:** ``trial``
+    - **Root URL:** ``http://try.<your-domain-name>``
+    - **User Roles:** ``Everyone, Developer, Operator``
+    - **Identity Provider:** ``github/google/etc..
 
 # Zeus
 1. _Install Zeus_: Download the [zeus.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/zeus.yaml)
