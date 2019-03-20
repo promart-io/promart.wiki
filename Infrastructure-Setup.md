@@ -87,7 +87,7 @@
     - **Identity Provider:** ``github/google/etc..``
 
 # Try it Out
-1. _Install Try it Out: Download the [try-it-out.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/try-it-out.yaml)
+1. _Install Try it Out_: Download the [try-it-out.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/try-it-out.yaml)
         `kubectl create -f try-it-out.yaml`
 
     > **Note:** _Before creating the K8s resources, you should replace **<your-domain-name<your-domain-name>>** with your domain name (e.g. ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com)_
