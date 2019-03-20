@@ -7,6 +7,7 @@
   - [Try it Out](#Try-it-Out)
   - [Zeus](#Zeus)
   - [Low-Code Instance](#Low-Code-Instance)
+  - [Istio](#Istio)
 # Resources:
 > **Download the following resources, before continue reading**
   - [rbac-config.yaml](https://github.com/promart-io/promart-resources/blob/master/yaml/rbac-config.yaml)
@@ -115,3 +116,8 @@
     > **TODO**
 1. _Configure Authentication_:
     > **TODO**
+
+# Istio
+Disable Istio injections into the ``kube-system`` namespace
+
+``kubectl label namespace kube-system istio-injection=disabled``
